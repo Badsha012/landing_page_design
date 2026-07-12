@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ariya & Nabil Wedding</title>
+    <meta
+      name="description"
+      content="A polished wedding invitation website with event details, countdown, gallery, and RSVP."
+    />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Ariya and Nabil wedding home">
+        <span>A</span>
+        <span>&</span>
+        <span>N</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#story">Story</a>
+        <a href="#events">Events</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#rsvp">RSVP</a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero" aria-label="Wedding invitation hero">
+        <img
+          class="hero-photo"
+          src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=1800&q=82"
+          alt="Wedding table with flowers and candles"
+        />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Together with their families</p>
+          <h1>Ariya & Nabil</h1>
+          <p class="hero-date">Friday, 12 December 2026 . Dhaka, Bangladesh</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#rsvp">Send RSVP</a>
+            <a class="button secondary" href="#events">View Details</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="countdown-section" aria-label="Wedding countdown">
+        <div class="countdown" id="countdown">
+          <div><strong id="days">--</strong><span>Days</span></div>
+          <div><strong id="hours">--</strong><span>Hours</span></div>
+          <div><strong id="minutes">--</strong><span>Minutes</span></div>
+          <div><strong id="seconds">--</strong><span>Seconds</span></div>
+        </div>
+      </section>
+
+      <section class="section split" id="story">
+        <div>
+          <p class="eyebrow dark">Our Story</p>
+          <h2>One city, two families, one beautiful beginning.</h2>
+        </div>
+        <div class="copy">
+          <p>
+            We are starting a new chapter surrounded by the people who shaped
+            us, loved us, and made this day possible.
+          </p>
+          <p>
+            Join us for an evening of vows, dinner, music, and warm memories at
+            Lakeshore Grand Hall.
+          </p>
+        </div>
+      </section>
+
+      <section class="section events" id="events">
+        <div class="section-heading">
+          <p class="eyebrow dark">Schedule</p>
+          <h2>Wedding Day Events</h2>
+        </div>
+        <div class="event-grid">
+          <article class="event-card">
+            <span class="time">4:30 PM</span>
+            <h3>Guest Arrival</h3>
+            <p>Welcome drinks, portraits, and seating.</p>
+          </article>
+          <article class="event-card">
+            <span class="time">5:30 PM</span>
+            <h3>Ceremony</h3>
+            <p>Family blessings and vows in the garden hall.</p>
+          </article>
+          <article class="event-card">
+            <span class="time">7:00 PM</span>
+            <h3>Dinner</h3>
+            <p>Traditional dinner service with a dessert table.</p>
+          </article>
+          <article class="event-card">
+            <span class="time">8:30 PM</span>
+            <h3>Reception</h3>
+            <p>Music, dancing, and late evening photos.</p>
+          </article>
+        </div>
+        <div class="venue">
+          <div>
+            <h3>Lakeshore Grand Hall</h3>
+            <p>Gulshan Avenue, Dhaka 1212</p>
+          </div>
+          <a
+            class="button map"
+            href="https://www.google.com/maps/search/?api=1&query=Gulshan+Avenue+Dhaka"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Open Map
+          </a>
+        </div>
+      </section>
+
+      <section class="section gallery" id="gallery">
+        <div class="section-heading">
+          <p class="eyebrow dark">Moments</p>
+          <h2>Gallery</h2>
+        </div>
+        <div class="gallery-grid">
+          <img
+            src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80"
+            alt="Wedding couple walking outdoors"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=900&q=80"
+            alt="Wedding reception table setting"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?auto=format&fit=crop&w=900&q=80"
+            alt="Wedding bouquet"
+          />
+        </div>
+      </section>
+
+      <section class="section rsvp" id="rsvp">
+        <div class="section-heading">
+          <p class="eyebrow dark">RSVP</p>
+          <h2>Let Us Know You Are Coming</h2>
+        </div>
+        <form id="rsvpForm" class="rsvp-form">
+          <label>
+            Full name
+            <input name="name" type="text" placeholder="Your name" required />
+          </label>
+          <label>
+            Phone or email
+            <input name="contact" type="text" placeholder="How we can reach you" required />
+          </label>
+          <label>
+            Guests
+            <select name="guests" required>
+              <option value="1">1 guest</option>
+              <option value="2">2 guests</option>
+              <option value="3">3 guests</option>
+              <option value="4">4 guests</option>
+            </select>
+          </label>
+          <label>
+            Attendance
+            <select name="attendance" required>
+              <option value="yes">Will attend</option>
+              <option value="no">Cannot attend</option>
+            </select>
+          </label>
+          <button class="button primary" type="submit">Submit RSVP</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>Ariya & Nabil . 12 December 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
